@@ -1,0 +1,30 @@
+name: arabic_lexica_app
+description: "Приложение для изучения арабских слов."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5
+  sqflite: ^2.3.2
+  path: ^1.9.0
+  cupertino_icons: ^1.0.8
+  json_annotation: ^4.9.0 # Для работы с JSON
+  shared_preferences: ^2.1.2 # Для хранения избранного слов
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.7 # Для генерации моделей из JSON
+  json_serializable: ^6.6.2 # Генерация кода для моделей
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/words.json

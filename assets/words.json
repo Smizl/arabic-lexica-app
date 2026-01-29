@@ -1,0 +1,53 @@
+[
+  {
+    "title": "Приветствия",
+    "words": [
+      {"arabic": "مرحبا", "transcription": "Marhaba", "translation": "Привет"},
+      {"arabic": "السلام عليكم", "transcription": "As-salamu alaykum", "translation": "Мир вам"},
+      {"arabic": "صباح الخير", "transcription": "Sabah al-khair", "translation": "Доброе утро"},
+      {"arabic": "مساء الخير", "transcription": "Masa' al-khair", "translation": "Добрый вечер"},
+      {"arabic": "مع السلامة", "transcription": "Ma'a as-salama", "translation": "До свидания"}
+    ]
+  },
+  {
+    "title": "Семья",
+    "words": [
+      {"arabic": "أب", "transcription": "Ab", "translation": "Отец"},
+      {"arabic": "أم", "transcription": "Um", "translation": "Мать"},
+      {"arabic": "أخ", "transcription": "Akh", "translation": "Брат"},
+      {"arabic": "أخت", "transcription": "Ukht", "translation": "Сестра"},
+      {"arabic": "جد", "transcription": "Jadd", "translation": "Дедушка"},
+      {"arabic": "جدة", "transcription": "Jadda", "translation": "Бабушка"}
+    ]
+  },
+  {
+    "title": "Дом",
+    "words": [
+      {"arabic": "بيت", "transcription": "Bayt", "translation": "Дом"},
+      {"arabic": "باب", "transcription": "Bab", "translation": "Дверь"},
+      {"arabic": "نافذة", "transcription": "Nafitha", "translation": "Окно"},
+      {"arabic": "مطبخ", "transcription": "Matbakh", "translation": "Кухня"},
+      {"arabic": "حمام", "transcription": "Hammam", "translation": "Ванная"}
+    ]
+  },
+  {
+    "title": "Еда",
+    "words": [
+      {"arabic": "خبز", "transcription": "Khobz", "translation": "Хлеб"},
+      {"arabic": "ماء", "transcription": "Ma'", "translation": "Вода"},
+      {"arabic": "قهوة", "transcription": "Qahwa", "translation": "Кофе"},
+      {"arabic": "شاي", "transcription": "Shay", "translation": "Чай"},
+      {"arabic": "فاكهة", "transcription": "Fakaha", "translation": "Фрукты"}
+    ]
+  },
+  {
+    "title": "Животные",
+    "words": [
+      {"arabic": "قط", "transcription": "Qitt", "translation": "Кот"},
+      {"arabic": "كلب", "transcription": "Kalb", "translation": "Собака"},
+      {"arabic": "حصان", "transcription": "Hisaan", "translation": "Лошадь"},
+      {"arabic": "بطة", "transcription": "Batta", "translation": "Утка"},
+      {"arabic": "طائر", "transcription": "Taa'ir", "translation": "Птица"}
+    ]
+  }
+]
